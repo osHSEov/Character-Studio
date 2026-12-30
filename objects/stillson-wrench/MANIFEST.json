@@ -1,0 +1,110 @@
+{
+  "id": "stillson-wrench",
+  "kind": "object",
+  "category": "interactive hand tool",
+  "sourceTool": "Blender 5.3.1",
+  "triangles": 20596,
+  "meshes": 28,
+  "materialCount": 6,
+  "textureCount": 0,
+  "units": "metres",
+  "referenceSizeXYZ": [
+    0.45,
+    0.107378,
+    0.044138
+  ],
+  "bones": [
+    "Root",
+    "Slide",
+    "Dial"
+  ],
+  "clips": [
+    "Open",
+    "Close",
+    "AdjustmentLoop"
+  ],
+  "fps": 30,
+  "travelMM": 33.91,
+  "turns": 4.8,
+  "axes": {
+    "X": "toward belt",
+    "Y": "toward shaft",
+    "Z": "presentation face"
+  },
+  "pivot": "Grip_Primary",
+  "attachments": {
+    "Grip_Primary": [
+      0,
+      0,
+      0
+    ],
+    "Grip_Secondary": [
+      -0.111617,
+      0.002119,
+      0
+    ],
+    "Belt": [
+      0.098901,
+      0.000353,
+      0
+    ]
+  },
+  "seconds": {
+    "Open": 2,
+    "Close": 2,
+    "AdjustmentLoop": 4
+  },
+  "rootMotion": false,
+  "rig": "Rigid bone parenting",
+  "compression": "EXT_meshopt_compression, no pre-quantization",
+  "materials": [
+    "Signal enamel",
+    "Forged graphite",
+    "Satin nickel",
+    "Milled edges",
+    "Phosphate",
+    "Recess enamel"
+  ],
+  "collision": "engine specific, not included",
+  "actualCredits": 0,
+  "bytes": {
+    "assets/Stillson.fbx": 504460,
+    "assets/model-meshopt.glb": 455688,
+    "assets/model.glb": 646888,
+    "preview/Stillson.png": 1065072,
+    "preview/Grip.png": 139421,
+    "preview/Turntable.mp4": 3017768,
+    "preview/Detail.png": 691369,
+    "preview/Turnaround.png": 1161882,
+    "Viewer.html": 1523282,
+    "blender/Stillson.blend": 277212
+  },
+  "sha256": {
+    "README.md": "21170b41551380550f7017f90cc93e6597f4d7c2c62d27f8f58e7af213d123ac",
+    "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "index.html": "0153f41b16181f4775863a67c888ed158f0f2c278cf607a1b880096dce540de2",
+    "package.json": "6403a2a83b2c6c7163f732f375888e5313d7606e90f99a3c1c654c6ee39626ae",
+    "package-lock.json": "31bbe99f9fb30353114c7dbbe5f72e55b046cfdfab38f62a7d36f248dc35c35a",
+    "vite.config.js": "f856184597e33159ba223972cc8254fb4f3d301e1f488839d5abfa949bd99293",
+    "tsconfig.json": "1416dad534f125dd99064555270d0787380de400e652746ebabc5f649349b3de",
+    "check.mjs": "540676195ffdfa87d40c1b8bbec8884b9439e10c6611cef8004d0e3759965b02",
+    "inline.mjs": "e94e017727b0403b4abbb6d36644f8055547e02e93240d5cfa29b35824847b31",
+    "preview.mjs": "6d53be20a317b82ae881027196bbd5b077ac1564bc78dafb45547a511c360eb6",
+    "Viewer.html": "09edaec93165e1f2621b7259d4adefe67b7aadbdab812a30ed88f03508f97fac",
+    "assets/Stillson.fbx": "8fdf5eaa1c884929f9d30c92bdc7377cb886968b21d4ef3a89456790217019a2",
+    "assets/model-meshopt.glb": "64d3f52f7b1f59da74069af716f99a48144731d30d2de9299cbd4836706e645e",
+    "assets/model.glb": "db90aa81bb535738e1d05947992561d1e9b768c09828c387b4d1a8e173fae22c",
+    "blender/Stillson.blend": "c18fb40c4beb63bd0254e7015114a21265abc6b2c5745421432ed313a698cd21",
+    "blender/wrench.py": "5f11c24d2f8bf7c9a5df3188f10d5711ba24957e839423e5e5c16e9c1f6e5003",
+    "src/compress.js": "34aaade41f651b9574937d23d311497c00be54721995e867864053266ec625cc",
+    "src/demo.ts": "858bd2095b495abc30e3087f4409296eaa098087caad4db7baa3331e0966916d",
+    "src/studio.ts": "cfa332124598e78e1afd0f4a0f0ecf13a4c6e92b0f5f6083dd980365c55566e4",
+    "qa/qa-view.mjs": "614ff3bc6e1328fa784e69d83f26404c9c25653fe37d454e6d6d1f02ec068451",
+    "qa/reimport.py": "04f31a5e24ff6523b0414d1e86eb20c45a2d772b458436685685c2f916e35aa9",
+    "preview/Detail.png": "bc4005bde80df336ca818e2b9949dde58633e28561b4821527bdaf0310320168",
+    "preview/Grip.png": "ff647ded1cf05f4109c49605d38f4380d4fe51253df84f4fe79d35790ca141d3",
+    "preview/Stillson.png": "3f7531a2543cdff8d5c609254cb521887b3efd473038f5b2cea404987e904e19",
+    "preview/Turnaround.png": "224a853c9e4fd25206ab35dfcb2ff6139ba664c17a713106973f4e06e3aa2203",
+    "preview/Turntable.mp4": "158da68705d0c101013435024e510861f977076dd02d8219a4a847d7b8945c65"
+  }
+}

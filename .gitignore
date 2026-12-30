@@ -1,0 +1,39 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local input, working files and generated handoffs
+.env
+.env.*
+*.key
+*.pem
+.npmrc
+.DS_Store
+*.blend[0-9]*
+node_modules/
+dist/
+reports/
+references/
+archive/
+work/
+*.log
+*.zip
+.codex/
+.vscode/
+.idea/
+
+# Machine-specific production history and the unused first draft
+/docs/GENERATION_LOG.json
+/characters/stillson/
+*.p12
+*.pfx
+*.secret
+*.token
+.netrc

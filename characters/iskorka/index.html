@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Искорка · The Last Mint</title>
+    <style>
+      body {
+        margin: 0;
+        background: radial-gradient(ellipse at 50% 58%, #314954, #111a27 70%);
+        color: #ffe1ab;
+        text-align: center;
+        font: 15px system-ui;
+        overflow: hidden;
+      }
+      canvas {
+        display: block;
+      }
+      header,
+      footer {
+        position: absolute;
+        width: 100%;
+        pointer-events: none;
+      }
+      header {
+        top: 4%;
+        left: 4%;
+        text-align: left;
+        width: auto;
+      }
+      footer {
+        bottom: 5%;
+      }
+      h1 {
+        font: normal clamp(29px, 5vh, 48px) Georgia;
+        margin: 6px;
+      }
+      small {
+        letter-spacing: 4px;
+        color: #e3a55e;
+      }
+      p {
+        color: #c3d5d9;
+        margin: 9px;
+      }
+      button {
+        pointer-events: auto;
+        font: inherit;
+        color: inherit;
+        background: #192634;
+        border: 1px solid #886746;
+        border-radius: 22px;
+        padding: 9px 16px;
+        margin: 3px;
+        cursor: pointer;
+      }
+      button:hover,
+      button[aria-pressed='true'] {
+        background: #66402b;
+        border-color: #ffc480;
+      }
+      @media (max-width: 760px) {
+        header p {
+          display: none;
+        }
+        button {
+          font-size: 13px;
+          padding: 6px 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <small>THE LAST MINT</small>
+      <h1>Искорка</h1>
+      <p>Вращайте мышью · Колесо меняет масштаб</p>
+    </header>
+    <footer>
+      <p id="state">Загрузка…</p>
+      <button>Бег</button><button>Прыжок</button><button>Радость</button><button>Чих</button><button>Сон</button
+      ><button>Сумки</button><button>За монетами</button>
+    </footer>
+    <script type="module" src="./src/demo.ts"></script>
+  </body>
+</html>

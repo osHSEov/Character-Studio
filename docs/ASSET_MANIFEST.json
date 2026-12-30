@@ -1,0 +1,119 @@
+{
+  "assets": [
+    {
+      "id": "iskorka",
+      "category": "rigged-character",
+      "generationModel": null,
+      "sourceTool": "Blender 5.3.1",
+      "prompt": null,
+      "referenceAssetIds": [
+        "C01b"
+      ],
+      "parameters": {
+        "bones": 40,
+        "triangles": 17194,
+        "clips": []
+      },
+      "seed": null,
+      "jobId": null,
+      "estimatedTransferCost": 0,
+      "actualTransferCost": 0,
+      "source": "characters/iskorka/blender/drake.py",
+      "editable": "characters/iskorka/blender/Iskorka.blend",
+      "primary": "characters/iskorka/assets/drake.glb",
+      "optimized": "characters/iskorka/assets/drake-meshopt.glb",
+      "processing": "Обычный и Meshopt GLB, локальный просмотрщик Three.js, инспекция, проверка распакованного комплекта",
+      "manifest": "characters/iskorka/MANIFEST.json",
+      "viewer": "characters/iskorka/Iskorka.html",
+      "integrationStatus": "standalone",
+      "acceptanceStatus": "verified locally",
+      "rights": "Исходники игры владельца. См. LICENSE в комплекте Искорки."
+    },
+    {
+      "id": "lumen-zombie",
+      "category": "rigged-character",
+      "generationModel": null,
+      "sourceTool": "Blender 5.3.1",
+      "prompt": null,
+      "referenceAssetIds": [
+        "user-turnaround"
+      ],
+      "parameters": {
+        "bones": 17,
+        "triangles": 18520,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Run",
+          "Grab",
+          "Hit",
+          "Wave"
+        ]
+      },
+      "seed": null,
+      "jobId": null,
+      "estimatedTransferCost": 0,
+      "actualTransferCost": 0,
+      "source": "characters/lumen-zombie/blender/zombie.py",
+      "editable": "characters/lumen-zombie/blender/Lumen.blend",
+      "primary": "characters/lumen-zombie/assets/zombie.glb",
+      "optimized": "characters/lumen-zombie/assets/zombie-meshopt.glb",
+      "processing": "Обычный и Meshopt GLB, локальный просмотрщик Three.js, инспекция, проверка распакованного комплекта",
+      "manifest": "characters/lumen-zombie/MANIFEST.json",
+      "viewer": "characters/lumen-zombie/Zombie.html",
+      "integrationStatus": "standalone",
+      "acceptanceStatus": "verified locally",
+      "rights": "Дизайн по рисунку, предоставленному для данной работы. Уточнить права у автора перед распространением."
+    },
+    {
+      "id": "stillson-wrench",
+      "category": "interactive-prop",
+      "generationModel": null,
+      "sourceTool": "Blender 5.3.1",
+      "prompt": null,
+      "referenceAssetIds": [
+        "user-stillson-sheet"
+      ],
+      "parameters": {
+        "triangles": 20596,
+        "meshes": 28,
+        "materialCount": 6,
+        "textureCount": 0,
+        "units": "metres",
+        "referenceSizeXYZ": [
+          0.45,
+          0.107378,
+          0.044138
+        ],
+        "bones": [
+          "Root",
+          "Slide",
+          "Dial"
+        ],
+        "clips": [
+          "Open",
+          "Close",
+          "AdjustmentLoop"
+        ],
+        "fps": 30,
+        "travelMM": 33.91,
+        "turns": 4.8
+      },
+      "seed": null,
+      "jobId": null,
+      "estimatedTransferCost": 0,
+      "actualTransferCost": 0,
+      "source": "objects/stillson-wrench/blender/wrench.py",
+      "editable": "objects/stillson-wrench/blender/Stillson.blend",
+      "primary": "objects/stillson-wrench/assets/model.glb",
+      "optimized": "objects/stillson-wrench/assets/model-meshopt.glb",
+      "fbx": "objects/stillson-wrench/assets/Stillson.fbx",
+      "processing": "Procedural solids, bone-parented mechanics, PBR, lossless Meshopt, offline Three.js viewer and turntable",
+      "manifest": "objects/stillson-wrench/MANIFEST.json",
+      "viewer": "objects/stillson-wrench/Viewer.html",
+      "integrationStatus": "Offline Chromium, Lumen fit and Godot 4.8 headless import",
+      "acceptanceStatus": "Local QA complete, awaiting owner review",
+      "rights": "User-supplied design. No additional distribution rights asserted."
+    }
+  ]
+}

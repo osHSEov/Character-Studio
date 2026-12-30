@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stillson — Трубный ключ</title>
+<style>
+*{box-sizing:border-box}
+:root{--red:#c62420;--ink:#232327;--sub:#6a6867;--edge:#26221e20}
+body{height:100vh;margin:0;overflow:hidden;color:var(--ink);background:radial-gradient(ellipse at 50% 42%,#fff 8%,#f7f6f3 61%,#e7e5e0);font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab;filter:drop-shadow(0 7px 5px #2d0c0636) drop-shadow(0 14px 15px #30211b22)}
+canvas:active{cursor:grabbing}
+main{position:absolute;inset:68px 0 142px}
+header,footer{position:absolute;left:3.3vw;right:3.3vw;display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{top:3.6vh;pointer-events:none}
+h1{margin:0;font-size:clamp(27px,3.1vw,48px);letter-spacing:-.055em;font-weight:760;line-height:1.15}
+small,output,.label{font:600 11px ui-monospace,Menlo,monospace;letter-spacing:.1em}
+small{display:flex;align-items:center;gap:9px;margin-bottom:6px;color:var(--sub)}
+small:before{content:"";width:23px;height:11px;transform:skewX(-24deg);background:linear-gradient(to right,var(--red) 29%,transparent 29% 36%,var(--red) 36% 65%,transparent 65% 72%,var(--red) 72%)}
+nav,.tools,.dock,.group{display:flex;align-items:center;justify-content:center;gap:5px;pointer-events:auto}
+button,select{font:inherit;line-height:1;color:inherit;cursor:pointer;background:transparent;padding:11px 14px;border:0;border-radius:10px;transition:background .15s,color .15s}
+button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px}
+button:hover,select:hover{background:#8380801a}
+button[aria-pressed=true]{background:var(--ink);color:white}
+.tools{background:#ffffffc4;border:1px solid var(--edge);border-radius:14px;padding:4px}
+.tools button{padding:9px 11px}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+footer{bottom:3.7vh;flex-direction:column;gap:14px}
+.dock{gap:15px;background:#ffffffed;padding:12px 18px 12px 14px;border-radius:18px;box-shadow:0 6px 32px #1511110c,0 1px 4px #1511110c;border:1px solid #2826251a}
+#play{background:var(--red);color:white;border-radius:50%;width:42px;height:42px;padding:0}
+#play:hover{background:#a51013} #play svg{fill:currentColor;stroke:none}
+#play[aria-pressed=true] .start,#play[aria-pressed=false] .pause{display:none}
+select{font-weight:550;padding:10px 4px}
+#speed{color:var(--sub);font-size:13px}
+.range{width:clamp(190px,21vw,335px);display:grid;grid-template-columns:1fr auto;gap:3px 20px}
+.label{color:var(--sub);letter-spacing:.05em}
+output{color:var(--red);font-variant-numeric:tabular-nums;letter-spacing:0}
+input{margin:0;cursor:ew-resize;grid-column:1/3;width:100%;accent-color:var(--red)}
+i{width:1px;height:24px;background:var(--edge);margin:0 4px}
+#hint{position:fixed;left:3.3vw;bottom:5vh;font-size:12px;color:var(--sub);line-height:1.65;pointer-events:none}
+@media(max-width:1100px){#hint{display:none}}
+@media(max-width:720px){
+ header{top:16px;align-items:flex-start}small{font-size:9px;letter-spacing:.04em}small:before{width:17px;height:9px}
+ .tools span,nav span{display:none}.tools button{padding:7px;min-height:32px}
+ footer{bottom:15px;gap:9px}button,select{font-size:12px;padding:7px 8px}nav,.tools{gap:0}
+ .dock{padding:9px 15px;gap:6px 12px;flex-wrap:wrap;width:min(100%,380px)}.dock i{display:none}
+ .range{width:100%}#play{height:35px;width:35px}main{inset:76px 0 163px}
+}
+@media(max-height:510px){header{top:6px}h1{font-size:20px}small{display:none}footer{bottom:4px;gap:2px}.dock{width:auto;padding:3px 8px;flex-wrap:nowrap}.range{width:150px}main{inset:40px 0 89px}}
+</style></head>
+<body>
+<main></main>
+<header><div><small>ТРУБНЫЙ КЛЮЧ　/　450 ММ</small><h1>Stillson</h1></div>
+<div class="tools">
+<button id="material" aria-pressed="true" title="Материалы" aria-label="Материалы"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M6.8 11a5.5 5.5 0 0 1 4.3-4.5M7 19l12-12M11 21l10-10M16 20l4-4"/></svg><span>Материалы</span></button>
+<button id="wire" aria-pressed="false" title="Сетка" aria-label="Сетка"><svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 15V12L12 2M3 17l9-5 9 5"/></svg><span>Сетка</span></button>
+<i></i><button id="photo" title="Сохранить прозрачный PNG" aria-label="PNG"><svg viewBox="0 0 24 24"><path d="M3 6h4l2-3h6l2 3h4v14H3z"/><circle cx="12" cy="13" r="4"/></svg><span>PNG</span></button></div></header>
+<footer>
+<nav aria-label="Вид"><button data-angle="40">¾</button><button data-angle="0">Спереди</button><button data-angle="180">Сзади</button><button data-angle="90">Сбоку</button><button data-angle="270">Сверху</button><i></i>
+<button id="rotate" aria-pressed="false" title="Автовращение" aria-label="Автовращение"><svg viewBox="0 0 24 24"><path d="M6 15c-6-2-5-9 6-9s13 9 0 10m3-4-4 4 4 4"/></svg><span>Вращение</span></button></nav>
+<div class="dock">
+<button id="play" aria-label="Воспроизведение" title="Пуск и пауза · Пробел" aria-pressed="false"><svg viewBox="0 0 24 24"><path class="start" d="M7 4l13 8-13 8z"/><path class="pause" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<select id="clip" aria-label="Клип"><option value="AdjustmentLoop">Регулировка</option><option value="Open">Открыть</option><option value="Close">Закрыть</option></select>
+<select id="speed" aria-label="Скорость"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select>
+<i></i><label class="range"><span class="label">РАСКРЫТИЕ</span><output></output><input type="range" min="0" max="1000" value="333" aria-label="Раскрытие губок"></label>
+</div></footer>
+<div id="hint">ЛКМ · вращение　 ПКМ · сдвиг<br>Колесо · масштаб</div>
+<script type="module" src="./src/demo.ts"></script></body></html>
